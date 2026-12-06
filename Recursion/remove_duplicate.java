@@ -2,7 +2,6 @@ import java.util.*;
 public class remove_duplicate 
 {
     public static boolean map[] = new boolean[26];
-
     public static void dupl(String str,int idx,String newstr)
     {
         if(idx == str.length())
