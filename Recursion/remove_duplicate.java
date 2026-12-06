@@ -1,5 +1,4 @@
 import java.util.*;
-
 public class remove_duplicate 
 {
     public static boolean map[] = new boolean[26];
