@@ -1,3 +1,4 @@
+
 import java.util.Scanner;
 class cal
 {
@@ -32,7 +33,7 @@ public class sanple_calc extends cal
         System.out.print("---3.multiplication---");
         System.out.print("---4.division---");
         
-         Scanner sc =new Scanner(System.in);
+        Scanner sc =new Scanner(System.in);
         System.out.println();
         System.out.print("enter choice :- ");
         int ch = sc.nextInt();
