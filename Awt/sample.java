@@ -1,7 +1,6 @@
 import java.awt.*;
 import java.awt.event.*;
 import java.util.*;
-
 class method extends Frame implements ActionListener
 {
     Label lbl_id,lbl_name,lbl_sub,lbl_mark;
