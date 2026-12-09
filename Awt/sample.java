@@ -13,6 +13,7 @@ class method extends Frame implements ActionListener
         this.setLayout(new FlowLayout());
         this.setSize(400,400);
 
+        
         lbl_id = new Label("Id :- ");
         add(lbl_id);
         txt_id = new TextField(5);
