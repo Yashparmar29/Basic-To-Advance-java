@@ -41,7 +41,6 @@ class b extends Thread
         }
     }
 }
-
 class c extends Thread
 {
     public void run()
