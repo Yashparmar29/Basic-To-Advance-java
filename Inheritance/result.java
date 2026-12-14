@@ -6,7 +6,6 @@ class subject
     int num = sc.nextInt();
     String sub[] = new String[num];
     int marks[] = new int[num];
-    
     void show()
     {
         for(int i=0;i<num;i++)
