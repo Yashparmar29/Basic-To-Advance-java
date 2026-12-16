@@ -2,7 +2,6 @@ import java.io.DataInputStream;
 import java.io.DataOutputStream;
 import java.net.*;
 
-
 public class Server 
 {
     public static void main(String[] args) throws Exception
