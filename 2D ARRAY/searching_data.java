@@ -1,5 +1,4 @@
 import java.util.Scanner;
-
 public class searching_data 
 {
     public static void main(String[] args) 
